@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Əli",
+    "surname": "Həsənov",
+    "age": 25,
+    "city": "Bakı"
+  },
+  {
+    "name": "Leyla",
+    "surname": "Məmmədova",
+    "age": 31,
+    "city": "Gəncə"
+  },
+  {
+    "name": "Rəşad",
+    "surname": "Quliyev",
+    "age": 19,
+    "city": "Sumqayıt"
+  },
+  {
+    "name": "Aygün",
+    "surname": "Əliyeva",
+    "age": 42,
+    "city": "Şəki"
+  },
+  {
+    "name": "Elvin",
+    "surname": "Hüseynov",
+    "age": 28,
+    "city": "Lənkəran"
+  },
+  {
+    "name": "Nigar",
+    "surname": "Cəfərova",
+    "age": 35,
+    "city": "Mingəçevir"
+  }
+]
