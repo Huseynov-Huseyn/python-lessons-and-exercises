@@ -1,0 +1,4 @@
+Today I learned how to work with files.
+Main modes: r, w, a, x.
+You should always check the encoding when writing.
+Tomorrow I will learn pathlib.
