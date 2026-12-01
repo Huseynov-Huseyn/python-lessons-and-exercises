@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Əli Həsənov",
+    "phone": "050-111-22-33",
+    "city": "Bakı"
+  },
+  {
+    "name": "Leyla Məmmədova",
+    "phone": "055-222-33-44",
+    "city": "Gəncə"
+  },
+  {
+    "name": "Rəşad Quliyev",
+    "phone": "070-333-44-55",
+    "city": "Sumqayıt"
+  },
+  {
+    "name": "Aygün Əliyeva",
+    "phone": "051-444-55-66",
+    "city": "Şəki"
+  },
+  {
+    "name": "Elvin Hüseynov",
+    "phone": "050-555-66-77",
+    "city": "Lənkəran"
+  },
+  {
+    "name": "Nigar Cəfərova",
+    "phone": "055-666-77-88",
+    "city": "Bakı"
+  },
+  {
+    "name": "Fərid Rzayev",
+    "phone": "070-777-88-99",
+    "city": "Bakı"
+  },
+  {
+    "name": "Səbinə Əhmədova",
+    "phone": "051-888-99-00",
+    "city": "Gəncə"
+  }
+]

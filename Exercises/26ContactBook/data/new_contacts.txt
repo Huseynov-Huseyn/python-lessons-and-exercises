@@ -1,0 +1,9 @@
+Orxan Şükürov;050-123-45-67;Naxçıvan
+  Ülviyyə İsmayılova ; 055-234-56-78 ; Bakı  
+
+Çingiz Qasımov;070-345-67-89
+Leyla Məmmədova;055-222-33-44;Gəncə
+Aysel Nəbiyeva;051-456-78-90;Şirvan
+Orxan Şükürov;050-123-45-67;Naxçıvan
+;050-999-00-11;Bakı
+Kamran Əliyev;070-567-89-01;Mingəçevir
