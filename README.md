@@ -9,7 +9,7 @@ complete mini-program written after the matching lessons.
 ## Repository structure
 
 ```
-Python-Beginning/
+python-lessons-and-exercises/
 ├── Lessons/       # one folder per topic, scripts with explanatory comments
 ├── Exercises/     # practice programs, from easy to harder
 ├── pyproject.toml # project metadata and dependencies
